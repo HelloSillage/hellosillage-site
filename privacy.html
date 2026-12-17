@@ -1,37 +1,21 @@
 <!doctype html>
+<!-- Fichier généré par tools/build_legal.py à partir de app/*.md : ne pas modifier à la main. -->
 <html lang="en">
 
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Sillage – Privacy / Confidentialité</title>
-    <meta name="robots" content="noindex">
+    <title>Sillage – Privacy</title>
     <style>
-        body {
-            margin: 0 auto;
-            max-width: 640px;
-            padding: 32px 20px;
-            background: #000;
-            color: #e6e6e6;
-            font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif
-        }
-
-        h1 {
-            font-size: 24px
-        }
-
-        h2 {
-            font-size: 18px;
-            margin-top: 32px
-        }
-
-        a {
-            color: #2ecc71
-        }
-
-        [hidden] {
-            display: none !important
-        }
+        body { margin: 0 auto; max-width: 640px; padding: 32px 20px; background: #000; color: #e6e6e6; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif }
+        h1 { font-size: 24px }
+        h2 { font-size: 18px; margin-top: 32px }
+        a { color: #2ecc71 }
+        nav { display: flex; justify-content: space-between; gap: 12px }
+        nav span a { margin-left: 10px }
+        nav span a.on { color: #e6e6e6; text-decoration: none; font-weight: 600 }
+        section + section { margin-top: 48px }
+        [hidden] { display: none !important }
     </style>
     <link rel="icon" href="favicon.ico" sizes="48x48">
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -39,69 +23,123 @@
 </head>
 
 <body>
-    <p><a href="./">← Sillage</a></p>
-
-    <section id="fr" lang="fr" hidden>
-        <h1>Confidentialité</h1>
-        <p>Cette page explique ce que devient ton adresse e-mail si tu t'inscris sur hellosillage.app.</p>
-        <h2>Ce que nous collectons</h2>
-        <p>Ton adresse e-mail, la plateforme que tu choisis (Android ou iPhone), la langue de ton navigateur (français
-            ou
-            anglais) et la date d'inscription. Rien d'autre : aucun suivi publicitaire, aucun cookie.</p>
-        <h2>Pourquoi</h2>
-        <p>Uniquement pour te contacter à propos de la bêta et du lancement de l'application Sillage. Nous ne vendons ni
-            ne
-            partageons ton adresse.</p>
-        <h2>Où et combien de temps</h2>
-        <p>Les adresses sont stockées chez Cloudflare, notre prestataire d'hébergement, dans une base séparée de
-            l'application. Cloudflare est une entreprise américaine : les données peuvent être traitées hors de l'Union
-            européenne, dans le cadre de ses engagements contractuels. Pour limiter les abus, une empreinte non
-            réversible
-            de ton adresse IP est conservée une heure puis effacée. Les adresses e-mail sont supprimées au plus tard
-            trois
-            mois après le lancement, ou plus tôt sur simple demande.</p>
-        <h2>Tes droits</h2>
-        <p>Tu peux demander l'accès, la rectification ou la suppression de ton adresse à tout moment en écrivant à <a
-                href="mailto:contact@hellosillage.app">contact@hellosillage.app</a>. Tu peux aussi saisir la CNIL
-            (cnil.fr).
-        </p>
-    </section>
-
-    <section id="en" lang="en" hidden>
-        <h1>Privacy</h1>
-        <p>This page explains what happens to your email address if you sign up on hellosillage.app.</p>
-        <h2>What we collect</h2>
-        <p>Your email address, the platform you choose (Android or iPhone), your browser language (French or English)
-            and
-            the sign-up date. Nothing else: no advertising trackers, no cookies.</p>
-        <h2>Why</h2>
-        <p>Only to contact you about the beta and the launch of the Sillage app. We never sell or share your address.
-        </p>
-        <h2>Where and for how long</h2>
-        <p>Addresses are stored with Cloudflare, our hosting provider, in a database separate from the app. Cloudflare
-            is a
-            US company, so data may be processed outside the European Union under its contractual safeguards. To limit
-            abuse, a non-reversible fingerprint of your IP address is kept for one hour and then erased. Email addresses
-            are
-            deleted at the latest three months after launch, or sooner on request.</p>
-        <h2>Your rights</h2>
-        <p>You can ask to access, correct or delete your address at any time by writing to <a
-                href="mailto:contact@hellosillage.app">contact@hellosillage.app</a>. You may also contact your data
-            protection authority.</p>
-    </section>
-
+    <nav><a href="./">← Sillage</a><span><a href="?lang=fr" data-l="fr">FR</a><a href="?lang=en" data-l="en">EN</a><a href="?lang=es" data-l="es">ES</a></span></nav>
+    <div lang="fr" hidden>
+<section>
+<h1>Politique de confidentialité de Sillage</h1>
+<p>Dernière mise à jour : 17 décembre 2026</p>
+<p>Sillage colore sur une carte les rues que tu parcours. Pour ça, l'app a besoin de ta position : quand elle est fermée si tu l'autorises, ou seulement quand elle est ouverte si tu préfères. Cette page explique ce que nous collectons, pourquoi, combien de temps nous le gardons et comment tout supprimer.</p>
+<h2>Qui est responsable de tes données</h2>
+<p>Sillage est édité à titre personnel et non professionnel par une personne physique, en France. Contact : <a href="mailto:contact@hellosillage.app">contact@hellosillage.app</a>.</p>
+<h2>Ce que nous collectons</h2>
+<ul><li><strong>Ton compte</strong> : adresse e-mail, mot de passe (stocké chiffré, jamais lisible par nous) et pseudo.</li><li><strong>Ta position</strong> : coordonnées GPS précises, date, heure et précision de chaque point, <strong>même quand l'app est fermée ou que tu ne l'utilises pas</strong>, si tu as choisi « Toujours autoriser ». C'est ce qui permet de colorer les rues que tu parcours.</li><li><strong>Ton choix</strong> : tu peux aussi n'autoriser la localisation que lorsque l'app est ouverte (« Seulement si l'app est en cours d'utilisation »). Sillage fonctionne alors uniquement pendant que tu l'utilises : tes rues et tes statistiques seront moins complètes, mais rien n'est collecté app fermée.</li><li><strong>Ce que nous en déduisons</strong> : rues et îlots explorés, distances, villes et pays visités, statistiques.</li><li><strong>Ton téléphone</strong> : un identifiant créé par l'app, et le jeton qui permet de t'envoyer des notifications.</li><li><strong>Tes réglages</strong> : langue, unités, fuseau horaire, heure du bilan quotidien.</li><li><strong>Tes messages</strong> : les idées, bugs et avis que tu nous envoies, avec les captures que tu joins et, si tu l'acceptes, des informations techniques (version de l'app, système, modèle du téléphone, langue, état de la permission de localisation), pour nous aider à améliorer l'application.</li><li><strong>Inscription à la bêta</strong> : l'adresse e-mail que tu nous donnes pour le Play Store (dans l'app ou sur hellosillage.app).</li></ul>
+<p>Nous ne collectons pas tes contacts, tes photos (sauf celles que tu choisis de joindre à un message), ni ton micro. Tes images et stories créées dans l'app restent sur ton téléphone.</p>
+<h2>Pourquoi</h2>
+<ul><li>Faire fonctionner Sillage : ta carte, tes statistiques, tes villes et pays, ton bilan quotidien.</li><li>T'envoyer les notifications que tu as activées.</li><li>Garder ton compte en sécurité (connexion, codes envoyés par e-mail).</li><li>Corriger les bugs et améliorer l'app à partir de tes messages.</li></ul>
+<p>Base légale : l'exécution du service que tu demandes en créant un compte. Pour la localisation en arrière-plan et les notifications, c'est aussi ton accord, donné dans les réglages du téléphone et que tu peux retirer à tout moment.</p>
+<p><strong>Tes données ne sont jamais vendues, ni utilisées à des fins publicitaires.</strong> Il n'y a pas de publicité dans Sillage, et nous ne partageons pas tes données avec des annonceurs ou des courtiers en données.</p>
+<h2>Avec qui elles sont partagées</h2>
+<p>Seulement avec les prestataires nécessaires au service, qui ne peuvent pas les utiliser pour autre chose :</p>
+<ul><li><strong>OVHcloud</strong> (serveurs en Allemagne, Union européenne) : nos serveurs et notre base de données.</li><li><strong>Resend</strong> (États-Unis) : envoi des e-mails (codes, confirmations, rappels). Reçoit ton adresse e-mail et le contenu du message.</li><li><strong>Google Firebase Cloud Messaging</strong> (États-Unis) : acheminement des notifications. Reçoit le jeton de notification de ton téléphone.</li><li><strong>Cloudflare</strong> (États-Unis) : stockage des inscriptions faites sur le site hellosillage.app (e-mail, plateforme, langue, date). Une empreinte non réversible de ton adresse IP est gardée une heure contre les abus.</li><li><strong>Mapbox</strong> (États-Unis) : affichage des fonds de carte. Reçoit, comme tout site web, ton adresse IP et les zones de carte affichées, mais pas ton historique de positions. Leur télémétrie est désactivée dans Sillage.</li></ul>
+<p>Les transferts hors de l'Union européenne sont encadrés par les clauses contractuelles types de la Commission européenne.</p>
+<h2>Combien de temps nous les gardons</h2>
+<ul><li><strong>Compte, positions et données associées</strong> (rues, îlots, statistiques) : tant que ton compte existe.</li><li><strong>Inscription sur le site</strong> : au plus tard 3 mois après le lancement public, ou plus tôt sur simple demande.</li><li><strong>Compte inactif</strong> : sans aucune activité pendant 12 mois, ton compte est programmé pour suppression. Tu es prévenu par e-mail et il suffit d'ouvrir l'app pour le garder.</li><li><strong>Après suppression</strong> : tout est effacé de nos serveurs. Une trace anonyme (date et nombre de lignes effacées, sans aucun identifiant) est conservée pour prouver que la suppression a eu lieu.</li></ul>
+<h2>Supprimer ton compte</h2>
+<p>Dans l'app : <strong>Compte → Comptes → Supprimer mon compte</strong>. Tu confirmes avec ton mot de passe et un code reçu par e-mail. La suppression a lieu <strong>30 jours</strong> plus tard : d'ici là, tu peux l'annuler depuis le bandeau rouge de l'app, ou en te reconnectant. Ensuite, toutes tes données sont définitivement effacées (positions, rues, îlots, statistiques, pseudo, messages) et ton compte de connexion est supprimé.</p>
+<p>Sans accès à l'app : écris-nous à <a href="mailto:contact@hellosillage.app">contact@hellosillage.app</a> depuis l'adresse de ton compte.</p>
+<h2>Tes droits</h2>
+<p>Tu peux demander à accéder à tes données, les corriger, les récupérer, t'opposer à un traitement ou en demander l'effacement, en écrivant à <a href="mailto:contact@hellosillage.app">contact@hellosillage.app</a>. Si tu estimes que tes droits ne sont pas respectés, tu peux porter plainte auprès de l'autorité de protection des données de ton pays.</p>
+<p>Tu peux aussi, à tout moment et sans nous écrire : retirer la permission de localisation ou de notification dans les réglages du téléphone (Sillage arrête alors de suivre ta position), ou supprimer ton compte depuis l'app.</p>
+<h2>Sécurité</h2>
+<p>Les échanges entre l'app et nos serveurs sont chiffrés (HTTPS). Les mots de passe sont stockés chiffrés. Sur ton téléphone, ta session est gardée dans le stockage sécurisé du système.</p>
+<h2>Âge minimum</h2>
+<p>Sillage est destiné aux personnes de 18 ans et plus.</p>
+<h2>Modifications</h2>
+<p>Si cette politique change de façon importante, nous te prévenons dans l'app ou par e-mail.</p>
+</section>
+    </div>
+    <div lang="en" hidden>
+<section>
+<h1>Sillage Privacy Policy</h1>
+<p>Last updated: December 17, 2026</p>
+<p>Sillage colors the streets you walk through on a map. To do that, the app needs your location: even when it is closed if you allow it, or only while it is open if you prefer. This page explains what we collect, why, how long we keep it and how to delete everything.</p>
+<h2>Who is responsible for your data</h2>
+<p>Sillage is published by a private individual, on a non-professional basis, in France. Contact: <a href="mailto:contact@hellosillage.app">contact@hellosillage.app</a>.</p>
+<h2>What we collect</h2>
+<ul><li><strong>Your account</strong>: email address, password (stored encrypted, never readable by us) and username.</li><li><strong>Your location</strong>: precise GPS coordinates, with the date, time and accuracy of each point, <strong>even when the app is closed or not in use</strong>, if you chose "Allow all the time". This is what lets us color the streets you walk through.</li><li><strong>Your choice</strong>: you can also allow location only while the app is open ("Only while using the app"). Sillage then works only while you use it: your streets and stats will be less complete, but nothing is collected when the app is closed.</li><li><strong>What we derive from it</strong>: streets and blocks explored, distances, cities and countries visited, stats.</li><li><strong>Your phone</strong>: an identifier created by the app, and the token used to send you notifications.</li><li><strong>Your settings</strong>: language, units, time zone, time of your daily summary.</li><li><strong>Your messages</strong>: the ideas, bugs and feedback you send us, with the screenshots you attach and, if you agree, technical information (app version, system, phone model, language, location permission status), to help us improve the app.</li><li><strong>Beta sign-up</strong>: the email address you give us for the Play Store (in the app or on hellosillage.app).</li></ul>
+<p>We do not collect your contacts, your photos (except those you choose to attach to a message) or your microphone. The images and stories you create in the app stay on your phone.</p>
+<h2>Why</h2>
+<ul><li>To run Sillage: your map, your stats, your cities and countries, your daily summary.</li><li>To send you the notifications you turned on.</li><li>To keep your account secure (sign-in, codes sent by email).</li><li>To fix bugs and improve the app based on your messages.</li></ul>
+<p>Legal basis: performing the service you ask for when you create an account. For background location and notifications, it is also your consent, given in your phone settings, which you can withdraw at any time.</p>
+<p><strong>Your data is never sold, and never used for advertising.</strong> There are no ads in Sillage, and we do not share your data with advertisers or data brokers.</p>
+<h2>Who we share it with</h2>
+<p>Only with the service providers the app needs, who cannot use it for anything else:</p>
+<ul><li><strong>OVHcloud</strong> (servers in Germany, European Union): our servers and database.</li><li><strong>Resend</strong> (United States): sending emails (codes, confirmations, reminders). Receives your email address and the message content.</li><li><strong>Google Firebase Cloud Messaging</strong> (United States): delivering notifications. Receives your phone's notification token.</li><li><strong>Cloudflare</strong> (United States): storing sign-ups made on the hellosillage.app website (email, platform, language, date). A non-reversible fingerprint of your IP address is kept for one hour to prevent abuse.</li><li><strong>Mapbox</strong> (United States): displaying map tiles. Like any website, it receives your IP address and the map areas displayed, but not your location history. Its telemetry is turned off in Sillage.</li></ul>
+<p>Transfers outside the European Union are covered by the European Commission's standard contractual clauses.</p>
+<h2>How long we keep it</h2>
+<ul><li><strong>Account, locations and related data</strong> (streets, blocks, stats): as long as your account exists.</li><li><strong>Website sign-up</strong>: at the latest 3 months after the public launch, or sooner on request.</li><li><strong>Inactive account</strong>: after 12 months without any activity, your account is scheduled for deletion. You are warned by email, and opening the app is enough to keep it.</li><li><strong>After deletion</strong>: everything is erased from our servers. An anonymous record (date and number of rows erased, with no identifier) is kept to prove the deletion took place.</li></ul>
+<h2>Delete your account</h2>
+<p>In the app: <strong>Account → Accounts → Delete my account</strong>. You confirm with your password and a code sent by email. The deletion happens <strong>30 days</strong> later: until then, you can cancel it from the red banner in the app, or by signing in again. After that, all your data is permanently erased (locations, streets, blocks, stats, username, messages) and your sign-in account is deleted.</p>
+<p>Without access to the app: write to <a href="mailto:contact@hellosillage.app">contact@hellosillage.app</a> from your account's email address.</p>
+<h2>Your rights</h2>
+<p>You can ask to access, correct or export your data, object to its processing or ask for it to be erased, by writing to <a href="mailto:contact@hellosillage.app">contact@hellosillage.app</a>. If you believe your rights are not respected, you can file a complaint with the data protection authority of your country.</p>
+<p>You can also, at any time and without writing to us: withdraw the location or notification permission in your phone settings (Sillage then stops tracking your location), or delete your account from the app.</p>
+<h2>Security</h2>
+<p>Data exchanged between the app and our servers is encrypted (HTTPS). Passwords are stored encrypted. On your phone, your session is kept in the system's secure storage.</p>
+<h2>Minimum age</h2>
+<p>Sillage is intended for people aged 18 and over.</p>
+<h2>Changes</h2>
+<p>If this policy changes significantly, we will let you know in the app or by email.</p>
+</section>
+    </div>
+    <div lang="es" hidden>
+<section>
+<h1>Política de privacidad de Sillage</h1>
+<p>Última actualización: 17 de diciembre de 2026</p>
+<p>Sillage colorea en un mapa las calles que recorres. Para ello, la app necesita tu ubicación: incluso cuando está cerrada si lo permites, o solo mientras está abierta si lo prefieres. Esta página explica qué recogemos, por qué, cuánto tiempo lo guardamos y cómo borrarlo todo.</p>
+<h2>Quién es responsable de tus datos</h2>
+<p>Sillage está editado a título personal y no profesional por una persona física, en Francia. Contacto: <a href="mailto:contact@hellosillage.app">contact@hellosillage.app</a>.</p>
+<h2>Qué recogemos</h2>
+<ul><li><strong>Tu cuenta</strong>: dirección de correo electrónico, contraseña (guardada cifrada, nunca legible por nosotros) y nombre de usuario.</li><li><strong>Tu ubicación</strong>: coordenadas GPS precisas, con la fecha, la hora y la precisión de cada punto, <strong>incluso cuando la app está cerrada o no la estás usando</strong>, si elegiste «Permitir todo el tiempo». Es lo que permite colorear las calles que recorres.</li><li><strong>Tu elección</strong>: también puedes permitir la ubicación solo mientras la app está abierta («Permitir solo mientras se usa la app»). Sillage funciona entonces solo mientras la usas: tus calles y estadísticas serán menos completas, pero no se recoge nada con la app cerrada.</li><li><strong>Lo que deducimos</strong>: calles y manzanas exploradas, distancias, ciudades y países visitados, estadísticas.</li><li><strong>Tu teléfono</strong>: un identificador creado por la app y el token que permite enviarte notificaciones.</li><li><strong>Tus ajustes</strong>: idioma, unidades, zona horaria, hora del resumen diario.</li><li><strong>Tus mensajes</strong>: las ideas, errores y opiniones que nos envías, con las capturas que adjuntas y, si lo aceptas, información técnica (versión de la app, sistema, modelo del teléfono, idioma, estado del permiso de ubicación), para ayudarnos a mejorar la aplicación.</li><li><strong>Inscripción en la beta</strong>: la dirección de correo que nos das para Play Store (en la app o en hellosillage.app).</li></ul>
+<p>No recogemos tus contactos, tus fotos (salvo las que decidas adjuntar a un mensaje) ni tu micrófono. Las imágenes y stories que creas en la app se quedan en tu teléfono.</p>
+<h2>Por qué</h2>
+<ul><li>Para que Sillage funcione: tu mapa, tus estadísticas, tus ciudades y países, tu resumen diario.</li><li>Para enviarte las notificaciones que has activado.</li><li>Para mantener tu cuenta segura (inicio de sesión, códigos enviados por correo).</li><li>Para corregir errores y mejorar la app a partir de tus mensajes.</li></ul>
+<p>Base legal: la prestación del servicio que solicitas al crear una cuenta. Para la ubicación en segundo plano y las notificaciones, también tu consentimiento, dado en los ajustes del teléfono, que puedes retirar en cualquier momento.</p>
+<p><strong>Tus datos nunca se venden ni se usan con fines publicitarios.</strong> No hay publicidad en Sillage, y no compartimos tus datos con anunciantes ni con intermediarios de datos.</p>
+<h2>Con quién se comparten</h2>
+<p>Solo con los proveedores que necesita el servicio, que no pueden usarlos para nada más:</p>
+<ul><li><strong>OVHcloud</strong> (servidores en Alemania, Unión Europea): nuestros servidores y nuestra base de datos.</li><li><strong>Resend</strong> (Estados Unidos): envío de correos (códigos, confirmaciones, recordatorios). Recibe tu dirección de correo y el contenido del mensaje.</li><li><strong>Google Firebase Cloud Messaging</strong> (Estados Unidos): entrega de notificaciones. Recibe el token de notificación de tu teléfono.</li><li><strong>Cloudflare</strong> (Estados Unidos): almacenamiento de las inscripciones hechas en el sitio hellosillage.app (correo, plataforma, idioma, fecha). Se guarda durante una hora una huella no reversible de tu dirección IP para evitar abusos.</li><li><strong>Mapbox</strong> (Estados Unidos): visualización de los mapas. Como cualquier sitio web, recibe tu dirección IP y las zonas del mapa mostradas, pero no tu historial de ubicaciones. Su telemetría está desactivada en Sillage.</li></ul>
+<p>Las transferencias fuera de la Unión Europea están cubiertas por las cláusulas contractuales tipo de la Comisión Europea.</p>
+<h2>Cuánto tiempo los guardamos</h2>
+<ul><li><strong>Cuenta, ubicaciones y datos asociados</strong> (calles, manzanas, estadísticas): mientras exista tu cuenta.</li><li><strong>Inscripción en el sitio web</strong>: como máximo 3 meses después del lanzamiento público, o antes si lo pides.</li><li><strong>Cuenta inactiva</strong>: tras 12 meses sin ninguna actividad, tu cuenta queda programada para su eliminación. Te avisamos por correo, y basta con abrir la app para conservarla.</li><li><strong>Tras la eliminación</strong>: todo se borra de nuestros servidores. Se conserva un registro anónimo (fecha y número de filas borradas, sin ningún identificador) para demostrar que la eliminación tuvo lugar.</li></ul>
+<h2>Eliminar tu cuenta</h2>
+<p>En la app: <strong>Cuenta → Cuentas → Eliminar mi cuenta</strong>. Confirmas con tu contraseña y un código recibido por correo. La eliminación se produce <strong>30 días</strong> después: hasta entonces, puedes cancelarla desde el banner rojo de la app o volviendo a iniciar sesión. Después, todos tus datos se borran definitivamente (ubicaciones, calles, manzanas, estadísticas, nombre de usuario, mensajes) y tu cuenta de acceso se elimina.</p>
+<p>Sin acceso a la app: escríbenos a <a href="mailto:contact@hellosillage.app">contact@hellosillage.app</a> desde la dirección de correo de tu cuenta.</p>
+<h2>Tus derechos</h2>
+<p>Puedes pedir acceder a tus datos, corregirlos, recuperarlos, oponerte a su tratamiento o solicitar su eliminación escribiendo a <a href="mailto:contact@hellosillage.app">contact@hellosillage.app</a>. Si consideras que no se respetan tus derechos, puedes presentar una reclamación ante la autoridad de protección de datos de tu país.</p>
+<p>También puedes, en cualquier momento y sin escribirnos: retirar el permiso de ubicación o de notificaciones en los ajustes del teléfono (Sillage deja entonces de seguir tu ubicación), o eliminar tu cuenta desde la app.</p>
+<h2>Seguridad</h2>
+<p>Los intercambios entre la app y nuestros servidores están cifrados (HTTPS). Las contraseñas se guardan cifradas. En tu teléfono, tu sesión se guarda en el almacenamiento seguro del sistema.</p>
+<h2>Edad mínima</h2>
+<p>Sillage está destinado a personas de 18 años o más.</p>
+<h2>Cambios</h2>
+<p>Si esta política cambia de forma importante, te avisaremos en la app o por correo.</p>
+</section>
+    </div>
     <script>
-        // Même détection de langue que la page d'accueil : français si le navigateur est en français, anglais sinon.
-        var lang = (navigator.language || "en").toLowerCase().indexOf("fr") === 0 ? "fr" : "en";
+        // Langue : ?lang=xx, sinon celle du navigateur (fr, es), sinon anglais.
+        var titles = {fr: "Confidentialité", en: "Privacy", es: "Privacidad"};
+        var q = (location.search.match(/[?&]lang=(fr|en|es)/) || [])[1];
+        var nav = (navigator.language || "en").toLowerCase().slice(0, 2);
+        var lang = q || (titles[nav] ? nav : "en");
         document.documentElement.lang = lang;
-        document.getElementById(lang).hidden = false;
-        document.title = lang === "fr" ? "Sillage – Confidentialité" : "Sillage – Privacy";
+        document.querySelectorAll('div[lang="' + lang + '"]').forEach(function (s) { s.hidden = false; });
+        document.querySelectorAll("nav span a").forEach(function (a) { if (a.dataset.l === lang) a.className = "on"; });
+        document.title = "Sillage – " + titles[lang];
     </script>
     <noscript>
         <style>
-            section[hidden] {
-                display: block !important
-            }
+            div[hidden] { display: block !important }
         </style>
     </noscript>
 </body>
