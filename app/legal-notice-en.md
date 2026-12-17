@@ -2,7 +2,7 @@
 
 ## Publisher
 
-Sillage (the app and the hellosillage.app website) is published by Julien Rousset, as a private individual, in France. Contact: contact@hellosillage.app.
+Sillage (the app and the hellosillage.app website) is published on a non-professional basis by a private individual who has chosen to remain anonymous, as allowed by article 6, III, 2 of the French law of June 21, 2004 on confidence in the digital economy. Contact: contact@hellosillage.app.
 
 ## Hosting
 

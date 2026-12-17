@@ -2,7 +2,7 @@
 
 ## Éditeur
 
-Sillage (l'app et le site hellosillage.app) est édité à titre personnel et non professionnel par Julien Rousset, en France. Contact : contact@hellosillage.app.
+Sillage (l'app et le site hellosillage.app) est édité à titre non professionnel par une personne physique qui a choisi de rester anonyme, conformément à l'article 6, III, 2 de la loi du 21 juin 2004 pour la confiance dans l'économie numérique. Contact : contact@hellosillage.app.
 
 ## Hébergement
 

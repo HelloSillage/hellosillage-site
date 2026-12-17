@@ -1,6 +1,6 @@
 # Eliminar tu cuenta de Sillage
 
-Esta página explica cómo eliminar tu cuenta de Sillage (editada por Julien Rousset) y todos los datos vinculados a ella.
+Esta página explica cómo eliminar tu cuenta de Sillage y todos los datos vinculados a ella.
 
 ## Desde la app
 

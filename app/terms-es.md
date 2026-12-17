@@ -6,7 +6,7 @@ Al crear una cuenta de Sillage o usar la app, aceptas estas condiciones. Son cor
 
 ## El servicio
 
-Sillage es una app que colorea en un mapa las calles que recorres, a partir de la ubicación de tu teléfono. Está editada a título personal por Julien Rousset, en Francia. Contacto: contact@hellosillage.app.
+Sillage es una app que colorea en un mapa las calles que recorres, a partir de la ubicación de tu teléfono. Está editada a título personal y no profesional por una persona física, en Francia. Contacto: contact@hellosillage.app.
 
 Sillage es hoy gratuito y sin publicidad. Más adelante podrá ofrecerse un plan de pago: su precio, su duración, cómo cancelarlo y tu derecho de desistimiento se te mostrarán antes de cualquier pago, y nunca se te cobrará nada sin tu consentimiento.
 

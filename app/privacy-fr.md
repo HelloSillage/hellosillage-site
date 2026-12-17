@@ -6,7 +6,7 @@ Sillage colore sur une carte les rues que tu parcours. Pour ça, l'app a besoin 
 
 ## Qui est responsable de tes données
 
-Sillage est édité à titre personnel par Julien Rousset, en France. Contact : contact@hellosillage.app.
+Sillage est édité à titre personnel et non professionnel par une personne physique, en France. Contact : contact@hellosillage.app.
 
 ## Ce que nous collectons
 

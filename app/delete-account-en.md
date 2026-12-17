@@ -1,6 +1,6 @@
 # Delete your Sillage account
 
-This page explains how to delete your Sillage account (published by Julien Rousset) and all the data linked to it.
+This page explains how to delete your Sillage account and all the data linked to it.
 
 ## From the app
 

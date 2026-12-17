@@ -6,7 +6,7 @@ By creating a Sillage account or using the app, you accept these terms. They are
 
 ## The service
 
-Sillage is an app that colors the streets you walk through on a map, based on your phone's location. It is published by Julien Rousset, as an individual, in France. Contact: contact@hellosillage.app.
+Sillage is an app that colors the streets you walk through on a map, based on your phone's location. It is published by a private individual, on a non-professional basis, in France. Contact: contact@hellosillage.app.
 
 Sillage is currently free and ad-free. A paid plan may be offered later: its price, duration, how to stop it and your right of withdrawal will be shown to you before any payment, and you will never be charged without your consent.
 

@@ -6,7 +6,7 @@ En créant un compte Sillage ou en utilisant l'app, tu acceptes ces conditions. 
 
 ## Le service
 
-Sillage est une app qui colore sur une carte les rues que tu parcours, à partir de la position de ton téléphone. Elle est éditée à titre personnel par Julien Rousset, en France. Contact : contact@hellosillage.app.
+Sillage est une app qui colore sur une carte les rues que tu parcours, à partir de la position de ton téléphone. Elle est éditée à titre personnel et non professionnel par une personne physique, en France. Contact : contact@hellosillage.app.
 
 Sillage est aujourd'hui gratuit et sans publicité. Une offre payante pourra être proposée plus tard : son prix, sa durée, la façon de l'arrêter et ton droit de rétractation te seront présentés avant tout paiement, et rien ne te sera facturé sans ton accord.
 

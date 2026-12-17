@@ -6,7 +6,7 @@ Sillage colors the streets you walk through on a map. To do that, the app needs 
 
 ## Who is responsible for your data
 
-Sillage is published by Julien Rousset, as an individual, in France. Contact: contact@hellosillage.app.
+Sillage is published by a private individual, on a non-professional basis, in France. Contact: contact@hellosillage.app.
 
 ## What we collect
 

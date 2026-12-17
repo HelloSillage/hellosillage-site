@@ -2,7 +2,7 @@
 
 ## Editor
 
-Sillage (la app y el sitio hellosillage.app) está editado a título personal y no profesional por Julien Rousset, en Francia. Contacto: contact@hellosillage.app.
+Sillage (la app y el sitio hellosillage.app) está editado a título no profesional por una persona física que ha decidido permanecer en el anonimato, conforme al artículo 6, III, 2 de la ley francesa del 21 de junio de 2004 para la confianza en la economía digital. Contacto: contact@hellosillage.app.
 
 ## Alojamiento
 
