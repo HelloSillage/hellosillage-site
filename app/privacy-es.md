@@ -17,6 +17,7 @@ Sillage está editado a título personal y no profesional por una persona físic
 - **Tu teléfono**: un identificador creado por la app y el token que permite enviarte notificaciones.
 - **Tus ajustes**: idioma, unidades, zona horaria, hora del resumen diario.
 - **Tus mensajes**: las ideas, errores y opiniones que nos envías, con las capturas que adjuntas y, si lo aceptas, información técnica (versión de la app, sistema, modelo del teléfono, idioma, estado del permiso de ubicación), para ayudarnos a mejorar la aplicación.
+- **Cómo usas la app**: las pantallas que abres y los pasos que completas (por ejemplo durante la bienvenida). Estos datos se quedan en nuestros propios servidores, sin herramientas de terceros, y solo sirven para estadísticas de conjunto con las que mejorar la app.
 - **Inscripción en la beta**: la dirección de correo que nos das para Play Store (en la app o en hellosillage.app).
 
 No recogemos tus contactos, tus fotos (salvo las que decidas adjuntar a un mensaje) ni tu micrófono. Las imágenes y stories que creas en la app se quedan en tu teléfono.
@@ -26,9 +27,9 @@ No recogemos tus contactos, tus fotos (salvo las que decidas adjuntar a un mensa
 - Para que Sillage funcione: tu mapa, tus estadísticas, tus ciudades y países, tu resumen diario.
 - Para enviarte las notificaciones que has activado.
 - Para mantener tu cuenta segura (inicio de sesión, códigos enviados por correo).
-- Para corregir errores y mejorar la app a partir de tus mensajes.
+- Para corregir errores y mejorar la app, a partir de tus mensajes y de la medición de uso.
 
-Base legal: la prestación del servicio que solicitas al crear una cuenta. Para la ubicación en segundo plano y las notificaciones, también tu consentimiento, dado en los ajustes del teléfono, que puedes retirar en cualquier momento.
+Base legal: la prestación del servicio que solicitas al crear una cuenta. Para la ubicación en segundo plano y las notificaciones, también tu consentimiento, dado en los ajustes del teléfono, que puedes retirar en cualquier momento. Para la medición de uso, nuestro interés legítimo en mejorar la app: puedes oponerte escribiéndonos.
 
 **Tus datos nunca se venden ni se usan con fines publicitarios.** No hay publicidad en Sillage, y no compartimos tus datos con anunciantes ni con intermediarios de datos.
 
