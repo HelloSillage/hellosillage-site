@@ -17,6 +17,7 @@ Sillage est édité à titre personnel et non professionnel par une personne phy
 - **Ton téléphone** : un identifiant créé par l'app, et le jeton qui permet de t'envoyer des notifications.
 - **Tes réglages** : langue, unités, fuseau horaire, heure du bilan quotidien.
 - **Tes messages** : les idées, bugs et avis que tu nous envoies, avec les captures que tu joins et, si tu l'acceptes, des informations techniques (version de l'app, système, modèle du téléphone, langue, état de la permission de localisation), pour nous aider à améliorer l'application.
+- **Ton utilisation de l'app** : les écrans que tu ouvres et les étapes que tu termines (par exemple dans l'onboarding). Ces mesures restent sur nos propres serveurs, sans outil tiers, et servent seulement à produire des statistiques d'ensemble pour améliorer l'app.
 - **Inscription à la bêta** : l'adresse e-mail que tu nous donnes pour le Play Store (dans l'app ou sur hellosillage.app).
 
 Nous ne collectons pas tes contacts, tes photos (sauf celles que tu choisis de joindre à un message), ni ton micro. Tes images et stories créées dans l'app restent sur ton téléphone.
@@ -26,9 +27,9 @@ Nous ne collectons pas tes contacts, tes photos (sauf celles que tu choisis de j
 - Faire fonctionner Sillage : ta carte, tes statistiques, tes villes et pays, ton bilan quotidien.
 - T'envoyer les notifications que tu as activées.
 - Garder ton compte en sécurité (connexion, codes envoyés par e-mail).
-- Corriger les bugs et améliorer l'app à partir de tes messages.
+- Corriger les bugs et améliorer l'app, à partir de tes messages et de la mesure d'utilisation.
 
-Base légale : l'exécution du service que tu demandes en créant un compte. Pour la localisation en arrière-plan et les notifications, c'est aussi ton accord, donné dans les réglages du téléphone et que tu peux retirer à tout moment.
+Base légale : l'exécution du service que tu demandes en créant un compte. Pour la localisation en arrière-plan et les notifications, c'est aussi ton accord, donné dans les réglages du téléphone et que tu peux retirer à tout moment. Pour la mesure d'utilisation, c'est notre intérêt légitime à améliorer l'app : tu peux t'y opposer en nous écrivant.
 
 **Tes données ne sont jamais vendues, ni utilisées à des fins publicitaires.** Il n'y a pas de publicité dans Sillage, et nous ne partageons pas tes données avec des annonceurs ou des courtiers en données.
 

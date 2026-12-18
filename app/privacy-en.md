@@ -17,6 +17,7 @@ Sillage is published by a private individual, on a non-professional basis, in Fr
 - **Your phone**: an identifier created by the app, and the token used to send you notifications.
 - **Your settings**: language, units, time zone, time of your daily summary.
 - **Your messages**: the ideas, bugs and feedback you send us, with the screenshots you attach and, if you agree, technical information (app version, system, phone model, language, location permission status), to help us improve the app.
+- **How you use the app**: the screens you open and the steps you complete (for example during onboarding). This data stays on our own servers, with no third-party tool, and is only used for overall statistics to improve the app.
 - **Beta sign-up**: the email address you give us for the Play Store (in the app or on hellosillage.app).
 
 We do not collect your contacts, your photos (except those you choose to attach to a message) or your microphone. The images and stories you create in the app stay on your phone.
@@ -26,9 +27,9 @@ We do not collect your contacts, your photos (except those you choose to attach 
 - To run Sillage: your map, your stats, your cities and countries, your daily summary.
 - To send you the notifications you turned on.
 - To keep your account secure (sign-in, codes sent by email).
-- To fix bugs and improve the app based on your messages.
+- To fix bugs and improve the app, based on your messages and usage measurement.
 
-Legal basis: performing the service you ask for when you create an account. For background location and notifications, it is also your consent, given in your phone settings, which you can withdraw at any time.
+Legal basis: performing the service you ask for when you create an account. For background location and notifications, it is also your consent, given in your phone settings, which you can withdraw at any time. For usage measurement, it is our legitimate interest in improving the app: you can object to it by writing to us.
 
 **Your data is never sold, and never used for advertising.** There are no ads in Sillage, and we do not share your data with advertisers or data brokers.
 
